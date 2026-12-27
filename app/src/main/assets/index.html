@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Parol Stack</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="ui">
+  <div id="scoreTop">0</div>
+</div>
+
+<div id="startScreen" class="overlay">
+  <div class="card">
+    <div class="starIcon">
+      <svg viewBox="0 0 100 100" width="72" height="72">
+        <polygon points="50,2 61,37 98,37 68,59 79,95 50,73 21,95 32,59 2,37 39,37"
+          fill="#ffd34d" stroke="#ff9d2f" stroke-width="3"/>
+      </svg>
+    </div>
+    <h1>PAROL STACK</h1>
+    <p class="sub">Tap to drop the lantern. Stack it straight.</p>
+    <div id="bestRow">Best: <span id="bestStart">0</span></div>
+    <button id="startBtn">TAP TO START</button>
+  </div>
+</div>
+
+<div id="overScreen" class="overlay hidden">
+  <div class="card">
+    <h1 id="overTitle">LANTERN DOWN!</h1>
+    <div class="scoreRow">
+      <div>
+        <div class="label">SCORE</div>
+        <div id="finalScore" class="bigNum">0</div>
+      </div>
+      <div>
+        <div class="label">BEST</div>
+        <div id="bestScore" class="bigNum">0</div>
+      </div>
+    </div>
+    <button id="retryBtn">TAP TO RETRY</button>
+  </div>
+</div>
+
+<div id="perfectFlash"></div>
+
+<script src="game.js"></script>
+</body>
+</html>
